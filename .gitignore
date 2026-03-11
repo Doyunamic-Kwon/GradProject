@@ -1,7 +1,11 @@
 venv_poc/
+venv_triposr/
 TripoSR/
 *.pyc
+*.pt
 __pycache__/
 .DS_Store
 data/*.mp4
 data/*.MOV
+docs/*.md
+STREET_GAUSSIANS_PLAN.md
